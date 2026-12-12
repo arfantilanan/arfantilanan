@@ -17,7 +17,7 @@
 <img src="https://img.icons8.com/fluency/32/idea.png" width="20" alt="" />&nbsp; Interested in **innovation** and **creativity**<br />
 <img src="https://img.icons8.com/fluency/32/books.png" width="20" alt="" />&nbsp; Continually **learning** new things<br />
 <img src="https://img.icons8.com/fluency/32/handshake.png" width="20" alt="" />&nbsp; Looking to collaborate on **UI/UX design** projects<br />
-<img src="https://img.icons8.com/fluency/32/new-post.png" width="20" alt="" />&nbsp; Reach me at **[anniefantilanan@gmail.com](mailto:anniefantilanan@gmail.com)**<br />
+<img src="https://img.icons8.com/fluency/32/new-post.png" width="20" alt="" />&nbsp; Reach me at **[anniefantilanan.uiux@gmail.com](mailto:anniefantilanan.uiux@gmail.com)**<br />
 <img src="https://img.icons8.com/fluency/32/domain.png" width="20" alt="" />&nbsp; Portfolio: https://anniefantilananportfolio.vercel.app/
 ### <img src="https://img.icons8.com/fluency/28/combo-chart.png" width="22" alt="" /> GitHub Contribution Highlights
 
