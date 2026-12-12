@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Annie+%F0%9F%91%8B;Passionate+about+UI%2FUX+Design;Innovation+%C2%B7+Creativity+%C2%B7+Collaboration" alt="Typing intro" />
 
 <p>
-  <a href="https://anniefantilanan.site"><img src="https://img.shields.io/badge/Portfolio-anniefantilanan.site-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://anniefantilananportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-anniefantilanan.site-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:anniefantilanan@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/arfantilanan"><img src="https://img.shields.io/github/followers/arfantilanan?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
 </p>
